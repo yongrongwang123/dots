@@ -1,0 +1,14 @@
+gui:
+  theme:
+    selectedLineBgColor:
+      - '#3b3c35'
+    inactiveViewSelectedLineBgColor:
+      - '#3b3c35'
+  nerdFontsVersion: 3
+  statusPanelView: allBranchesLog
+git:
+  diffRenderers:
+    - command: diff-so-fancy
+  autoFetch: false
+notARepository: skip
+promptToReturnFromSubprocess: false
